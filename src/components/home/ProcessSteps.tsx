@@ -5,32 +5,32 @@ const steps = [
   {
     icon: MessageSquare,
     step: "01",
-    title: "Free Quote",
-    description: "Contact us for a no-obligation quote. We'll discuss your project requirements and provide transparent pricing.",
+    title: "Free Consultation",
+    description: "Call us for a free, no-obligation consultation. We listen to your electrical needs and provide transparent pricing.",
   },
   {
     icon: ClipboardList,
     step: "02",
-    title: "Planning",
-    description: "We create a detailed project plan including materials, timeline, and any preparation work required.",
+    title: "Assessment",
+    description: "Our certified electricians assess your requirements and deliver a detailed quote with timeline and scope.",
   },
   {
     icon: HardHat,
     step: "03",
     title: "Preparation",
-    description: "Site is prepared, surfaces are cleaned and primed, and waterproofing membranes are applied where needed.",
+    description: "We prepare the site, ensure safety compliance, and arrange any necessary permits or notifications.",
   },
   {
     icon: Hammer,
     step: "04",
-    title: "Installation",
-    description: "Expert tile installation with precision cutting, proper adhesive application, and seamless grouting.",
+    title: "Expert Installation",
+    description: "Professional installation by certified electricians using quality materials and industry best practices.",
   },
   {
     icon: CheckCircle,
     step: "05",
-    title: "Sign-off",
-    description: "Final inspection, clean-up, and handover with warranty documentation for your records.",
+    title: "Testing & Sign-off",
+    description: "Full testing, safety inspection, compliance certification, and handover with warranty documentation.",
   },
 ];
 
@@ -49,10 +49,10 @@ export function ProcessSteps() {
             How We Work
           </span>
           <h2 className="mb-4 text-3xl font-bold text-foreground sm:text-4xl">
-            Our Process
+            Our Service Process
           </h2>
           <p className="mx-auto max-w-2xl text-muted-foreground">
-            From initial consultation to final sign-off, we keep you informed every step of the way.
+            From your first call to project completion, we maintain clear communication and professional standards throughout.
           </p>
         </motion.div>
 

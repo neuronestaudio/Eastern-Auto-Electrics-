@@ -1,43 +1,43 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { Building2, Home, Droplets, Bath, Trees, Waves, ArrowRight } from "lucide-react";
+import { Zap, Home, Building2, Lightbulb, AlertTriangle, Wifi, ArrowRight } from "lucide-react";
 
 const services = [
   {
-    icon: Building2,
-    title: "Commercial Tiling",
-    description: "High-traffic tiling for offices, retail, hospitality, and industrial spaces with minimal disruption.",
-    href: "/services/commercial-tiling",
+    icon: Zap,
+    title: "Switchboard Upgrades",
+    description: "Modern switchboard installations and upgrades for improved safety and capacity.",
+    href: "/services/switchboard-upgrades",
   },
   {
     icon: Home,
-    title: "Residential Tiling",
-    description: "Beautiful tile installations for kitchens, bathrooms, laundries, and living areas.",
-    href: "/services/residential-tiling",
+    title: "Residential Electrical",
+    description: "Complete residential electrical solutions - wiring, power points, lighting installations.",
+    href: "/services/residential-electrical",
   },
   {
-    icon: Droplets,
-    title: "Waterproofing",
-    description: "AS 3740 compliant waterproofing membranes for wet areas, balconies, and rooftops.",
-    href: "/services/waterproofing",
+    icon: Building2,
+    title: "Commercial Electrical",
+    description: "Professional commercial electrical services for offices, retail, and industrial facilities.",
+    href: "/services/commercial-electrical",
   },
   {
-    icon: Bath,
-    title: "Bathroom Fit-Outs",
-    description: "Complete bathroom and laundry renovations from demolition to final tile installation.",
-    href: "/services/bathroom-fitouts",
+    icon: Lightbulb,
+    title: "Lighting Design & Installation",
+    description: "Modern lighting solutions including LEDs, downlights, and energy-efficient installations.",
+    href: "/services/lighting-installation",
   },
   {
-    icon: Trees,
-    title: "Balconies & Outdoor",
-    description: "Weather-resistant tiling for balconies, patios, courtyards, and alfresco areas.",
-    href: "/services/balconies-outdoor",
+    icon: AlertTriangle,
+    title: "24/7 Emergency Services",
+    description: "Fast response for power outages, electrical faults, and urgent repairs anytime.",
+    href: "/services/emergency-electrical",
   },
   {
-    icon: Waves,
-    title: "Pool Tiling",
-    description: "Specialist pool and spa tiling with premium materials designed for chlorine exposure.",
-    href: "/services/pool-tiling",
+    icon: Wifi,
+    title: "Data & Network Cabling",
+    description: "Professional data cabling, network installations, and communication systems.",
+    href: "/services/data-cabling",
   },
 ];
 
@@ -53,13 +53,13 @@ export function ServicesGrid() {
           className="mb-12 text-center"
         >
           <span className="mb-3 inline-block text-sm font-semibold uppercase tracking-wider text-accent">
-            What We Do
+            What We Offer
           </span>
           <h2 className="mb-4 text-3xl font-bold text-foreground sm:text-4xl">
-            Our Services
+            Our Electrical Services
           </h2>
           <p className="mx-auto max-w-2xl text-muted-foreground">
-            From commercial fit-outs to residential renovations, we deliver expert tiling and waterproofing solutions across Melbourne.
+            Comprehensive electrical services for residential, commercial, and industrial projects throughout Melbourne. Licensed, certified, and available 24/7.
           </p>
         </motion.div>
 

@@ -2,66 +2,65 @@ import { Layout } from "../components/layout/Layout";
 import { SEOHead } from "../components/seo/SEOHead";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
-import { Building2, Home, Droplets, Bath, Trees, Waves, Wrench, ArrowRight } from "lucide-react";
+import { Building2, Home, Zap, Lightbulb, AlertTriangle, Wifi, Wrench, ArrowRight } from "lucide-react";
 
 const services = [
   {
-    icon: Building2,
-    title: "Commercial Tiling",
-    description: "High-traffic tiling solutions for offices, retail spaces, hospitality venues, and industrial facilities. We work around your schedule to minimise business disruption.",
-    features: ["Offices & Corporate", "Retail Showrooms", "Hospitality Venues", "Industrial Facilities"],
-    href: "/services/commercial-tiling",
+    icon: Zap,
+    title: "Switchboard Upgrades",
+    description: "Modern switchboard installations and upgrades for improved safety, capacity, and energy efficiency. We handle residential and commercial installations.",
+    features: ["Safety Upgrades", "Capacity Improvements", "Load Balancing", "Code Compliance"],
+    href: "/services/switchboard-upgrades",
   },
   {
     icon: Home,
-    title: "Residential Tiling",
-    description: "Transform your home with beautiful tile installations. From kitchen splashbacks to living room floors, we bring your vision to life with precision and care.",
-    features: ["Kitchens", "Living Areas", "Laundries", "Entranceways"],
-    href: "/services/residential-tiling",
+    title: "Residential Electrical",
+    description: "Complete residential electrical solutions including wiring, power points, lighting installations, and circuit installation for homes across Sydney.",
+    features: ["New Wiring", "Power Points", "Lighting Design", "Circuit Installation"],
+    href: "/services/residential-electrical",
   },
   {
-    icon: Droplets,
-    title: "Waterproofing",
-    description: "AS 3740 compliant waterproofing for all wet areas. Protect your property from water damage with our expertly applied membranes and sealing solutions.",
-    features: ["Bathrooms & Ensuites", "Balconies", "Rooftops", "Retaining Walls"],
-    href: "/services/waterproofing",
+    icon: Building2,
+    title: "Commercial Electrical",
+    description: "Professional electrical services for offices, retail, industrial facilities. From installations to maintenance, we keep your business running safely.",
+    features: ["Office Fitouts", "Industrial Installations", "Maintenance Contracts", "Compliance & Inspections"],
+    href: "/services/commercial-electrical",
   },
   {
-    icon: Bath,
-    title: "Bathroom Fit-Outs",
-    description: "Complete bathroom and laundry renovations from demolition to final finish. We coordinate every aspect to deliver stunning results on time and budget.",
-    features: ["Full Renovations", "Ensuite Conversions", "Laundry Upgrades", "Disability Modifications"],
-    href: "/services/bathroom-fitouts",
+    icon: Lightbulb,
+    title: "Lighting Design & Installation",
+    description: "Modern lighting solutions including LED downlights, accent lighting, energy-efficient designs, and lighting automation systems.",
+    features: ["LED Installation", "Downlights", "Accent Lighting", "Smart Systems"],
+    href: "/services/lighting-installation",
   },
   {
-    icon: Trees,
-    title: "Balconies & Outdoor",
-    description: "Weather-resistant tiling for outdoor living spaces. Our outdoor solutions combine durability with aesthetics for areas exposed to the elements.",
-    features: ["Balconies", "Courtyards", "Patios", "Alfresco Areas"],
-    href: "/services/balconies-outdoor",
+    icon: AlertTriangle,
+    title: "24/7 Emergency Services",
+    description: "Fast response for power outages, electrical faults, urgent repairs, and emergency make-safe work. Available round the clock, every day.",
+    features: ["Power Outages", "Fault Diagnosis", "Emergency Repairs", "Make Safe Work"],
+    href: "/services/emergency-electrical",
   },
   {
-    icon: Waves,
-    title: "Pool Tiling",
-    description: "Specialist pool and spa tiling with premium materials designed for chlorine exposure and constant water immersion. Create your backyard oasis.",
-    features: ["Swimming Pools", "Spas & Hot Tubs", "Pool Surrounds", "Water Features"],
-    href: "/services/pool-tiling",
+    icon: Wifi,
+    title: "Data & Network Cabling",
+    description: "Professional data cabling installations, network systems, and communication infrastructure for homes and businesses.",
+    features: ["Data Cabling", "Network Installation", "Internet Connectivity", "Communication Systems"],
+    href: "/services/data-cabling",
   },
   {
     icon: Wrench,
-    title: "Leak Repairs & Remedial",
-    description: "Expert diagnosis and repair of waterproofing failures. We identify the source of leaks and implement lasting solutions to protect your property.",
-    features: ["Leak Detection", "Membrane Repairs", "Grout Restoration", "Preventative Maintenance"],
-    href: "/services/leak-repairs",
+    title: "General Electrical Maintenance",
+    description: "Routine electrical maintenance, safety inspections, testing, and preventative work to keep your systems running safely and efficiently.",
+    features: ["Safety Inspections", "Testing & Tagging", "Fault Finding", "Preventative Maintenance"],
+    href: "/services/maintenance",
   },
 ];
-
 const Services = () => {
   return (
     <>
       <SEOHead
-        title="Our Services | Tiling & Waterproofing Melbourne | NZI"
-        description="Professional tiling and waterproofing services in Melbourne. Commercial, residential, pools, bathrooms, balconies, and more. AS 3740 compliant. Free quotes."
+        title="Our Services | Electrical Services Sydney | EASTERN AUTO ELECTRICS"
+        description="Professional electrical services in Sydney. Residential, commercial, industrial. Switchboard upgrades, lighting, data cabling, 24/7 emergency. Free quotes."
         canonical="/services"
       />
       <Layout>
@@ -77,10 +76,10 @@ const Services = () => {
                 Our Services
               </span>
               <h1 className="mb-6 text-4xl font-bold text-white sm:text-5xl">
-                Complete Tiling & Waterproofing Solutions
+                Professional Electrical Services
               </h1>
               <p className="text-lg text-white/80">
-                From residential bathrooms to commercial fit-outs, we deliver expert tiling and waterproofing services across Melbourne.
+                From residential installations to commercial fit-outs, we deliver expert electrical services across Sydney. 24/7 emergency response available.
               </p>
             </motion.div>
           </div>
@@ -143,10 +142,10 @@ const Services = () => {
               viewport={{ once: true }}
             >
               <h2 className="mb-4 text-3xl font-bold text-foreground">
-                Need Help Choosing?
+                Need Electrical Work?
               </h2>
               <p className="mx-auto mb-8 max-w-xl text-muted-foreground">
-                Not sure which service is right for your project? Contact us for expert advice and a free consultation.
+                Not sure which service you need? Contact us for expert advice and a free, no-obligation quote. Available 24/7 for emergencies.
               </p>
               <div className="flex flex-col justify-center gap-4 sm:flex-row">
                 <Link to="/contact" className="btn-primary">

@@ -55,10 +55,8 @@ export function Header() {
           <div className="flex h-20 items-center justify-between">
             {/* Logo */}
             <Link to="/" className="flex items-center gap-3">
-              <img src="/Meisan_-removebg-preview.png" alt="Meisam Tiling & Stone" className="h-10 w-10" />
-              <span className={`hidden sm:block text-lg font-bold ${isScrolled ? "text-foreground" : "text-white"}`}>
-                Meisam Tiling & Stone
-              </span>
+                <img src="/Logo 1 .png" alt="EASTERN AUTO ELECTRICS" className="h-12 w-auto" />
+                <img src="/Logo 2 .png" alt="EASTERN AUTO ELECTRICS" className="hidden sm:block h-10 w-auto" />
             </Link>
 
             {/* Desktop Navigation */}

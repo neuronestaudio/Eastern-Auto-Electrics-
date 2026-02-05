@@ -4,24 +4,24 @@ import { Star, Quote } from "lucide-react";
 const testimonials = [
   {
     id: 1,
-    name: "Sarah M.",
-    suburb: "Glen Waverley",
+    name: "Andrew",
+    suburb: "North Bondi",
     rating: 5,
-    text: "Excellent work on our bathroom renovation. The team was professional, punctual, and the finish is absolutely stunning. Highly recommend!",
+    text: "Peter tracked down the fault fast and got my car starting again. Experienced, thorough, and went the extra mile.",
   },
   {
     id: 2,
-    name: "David L.",
-    suburb: "Springvale",
+    name: "Shaz",
+    suburb: "Bondi",
     rating: 5,
-    text: "NZI tiled our entire ground floor and the quality is outstanding. They were meticulous with the preparation and the tiles are perfectly aligned.",
+    text: "Peter was on time, honest, and really knowledgeable. He came to me which made everything easy. I would call him again.",
   },
   {
     id: 3,
-    name: "Michael T.",
-    suburb: "Clayton",
+    name: "Ron C.",
+    suburb: "South Coogee",
     rating: 5,
-    text: "Had our balcony waterproofed and tiled. Great communication throughout the project and they cleaned up perfectly at the end. Very happy!",
+    text: "Peter solved a tricky electrical issue on my Corolla, sourced parts, and arrived exactly when he said he would. Fair pricing too.",
   },
 ];
 
@@ -39,11 +39,11 @@ export function Testimonials() {
           <span className="mb-3 inline-block text-sm font-semibold uppercase tracking-wider text-accent">
             Testimonials
           </span>
-          <h2 className="mb-4 text-3xl font-bold sm:text-4xl">
+          <h2 className="mb-4 text-3xl font-bold text-white sm:text-4xl">
             What Our Clients Say
           </h2>
           <p className="mx-auto max-w-2xl text-primary-foreground/70">
-            Don't just take our word for it. Here's what Melbourne homeowners and businesses have to say about our work.
+            Don't just take our word for it. Here's what Sydney drivers have to say about Peter's auto electrical work.
           </p>
         </motion.div>
 

@@ -2,12 +2,11 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Phone, Shield, Award, CheckCircle } from "lucide-react";
 import heroBg from "@/assets/hero-bg.jpg";
-import heroVideo from "@/assets/Bathroom_Animation_Video_For_Tiling.mp4";
 
 const trustBadges = [
-  { icon: Shield, text: "AS 3740 Compliant" },
-  { icon: Award, text: "Licensed & Insured" },
-  { icon: CheckCircle, text: "Warranty-Backed" },
+  { icon: Shield, text: "Fully Licensed & Insured" },
+  { icon: Award, text: "Certified Electricians" },
+  { icon: CheckCircle, text: "24/7 Emergency Service" },
 ];
 
 export function Hero() {
@@ -15,16 +14,16 @@ export function Hero() {
     <section className="relative min-h-screen overflow-hidden">
       {/* Background Video (with image fallback) */}
       <video
-        className="absolute inset-0 h-full w-full object-cover"
+        className="absolute inset-0 h-full w-full object-cover shadow-[0_20px_60px_rgba(0,0,0,0.35)]"
         autoPlay
         muted
         loop
         playsInline
         poster={heroBg}
       >
-        <source src={heroVideo} type="video/mp4" />
+        <source src="/Auto electrics video .mp4" type="video/mp4" />
       </video>
-      <div className="absolute inset-0 hero-bg opacity-70" />
+      <div className="absolute inset-0 hero-bg opacity-80" />
 
       {/* Content */}
       <div className="section-container relative z-10 flex min-h-screen items-center pb-20 pt-32">
@@ -37,26 +36,29 @@ export function Hero() {
               transition={{ duration: 0.6 }}
             >
               {/* Company Name */}
-              <h1 className="mb-8 font-bold leading-tight text-white">
-                <span className="block text-6xl sm:text-8xl lg:text-9xl">MEISAM</span>
-                <span className="block text-3xl sm:text-4xl lg:text-5xl">TILING & STONE</span>
-              </h1>
+                <div className="mb-8 inline-flex rounded-2xl bg-white/65 px-6 py-4 shadow-lg">
+                  <img
+                    src="/Logo 2 .png"
+                    alt="EASTERN AUTO ELECTRICS"
+                    className="h-32 w-auto sm:h-40 lg:h-48"
+                  />
+                </div>
 
               {/* Pre-headline badge */}
               <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-medium text-white/90 backdrop-blur-sm">
                 <span className="h-2 w-2 rounded-full bg-accent animate-pulse" />
-                Springvale & Melbourne-wide
+                Available 24/7 - Emergency Response
               </div>
 
               {/* Main Headline */}
-              <h1 className="mb-6 text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
-                Experts in{" "}
-                <span className="text-gradient-gold">Tiling & Waterproofing</span>
+              <h1 className="mb-6 inline-block rounded-xl bg-slate-900/70 px-4 py-3 text-[2.1rem] font-bold leading-tight text-white shadow-lg sm:text-[2.7rem] lg:text-[3.375rem]">
+                Expert Electrical Services{" "}
+                <span className="text-white">You Can Trust</span>
               </h1>
 
               {/* Subheadline */}
               <p className="mb-8 text-lg text-white/80 sm:text-xl">
-                Reliable, compliant, and built to last. Quality craftsmanship for commercial and residential projects across Melbourne.
+                Licensed and fully insured electricians serving Melbourne with residential, commercial, and industrial electrical solutions. Fast, professional, and reliable.
               </p>
 
               {/* CTAs */}
@@ -90,7 +92,7 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             <h3 className="mb-6 text-2xl font-bold text-foreground">
-              Get your Free Quote Today!
+              Request a Free Quote
             </h3>
 
             <form className="space-y-4">

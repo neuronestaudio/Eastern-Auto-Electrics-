@@ -8,8 +8,8 @@ interface SEOHeadProps {
   image?: string;
 }
 
-const defaultTitle = "NZI Tiling & Waterproofing | Melbourne Tiling Experts";
-const defaultDescription = "Expert tiling and waterproofing services across Melbourne. AS 3740 compliant, licensed, and insured. Commercial & residential projects. Get a free quote today.";
+const defaultTitle = "EASTERN AUTO ELECTRICS | Sydney Electricians 24/7";
+const defaultDescription = "Professional electrical services across Sydney. Licensed, insured electricians for residential, commercial & industrial. 24/7 emergency. Free quotes.";
 
 export function SEOHead({
   title = defaultTitle,
@@ -18,36 +18,36 @@ export function SEOHead({
   type = "website",
   image = "/og-image.jpg",
 }: SEOHeadProps) {
-  const siteUrl = "https://nzitiling.com.au";
+  const siteUrl = "https://easternautelectrics.com.au";
 
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "@id": siteUrl,
-    name: "NZI Tiling & Waterproofing Services",
+    name: "EASTERN AUTO ELECTRICS",
     description: defaultDescription,
     url: siteUrl,
     telephone: "0424479303",
-    email: "nzi_tiling@outlook.com",
+    email: "info@easternautelectrics.com.au",
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Springvale",
-      addressRegion: "VIC",
+      addressLocality: "Sydney",
+      addressRegion: "NSW",
       addressCountry: "AU",
     },
     areaServed: [
       {
         "@type": "City",
-        name: "Melbourne",
+        name: "Sydney",
       },
       {
         "@type": "Place",
-        name: "Springvale",
+        name: "Inner West",
       },
     ],
     serviceType: [
-      "Tiling Services",
-      "Waterproofing Services",
+      "Electrical Services",
+      "Emergency Electrician",
       "Bathroom Renovations",
       "Commercial Tiling",
       "Pool Tiling",
@@ -82,8 +82,8 @@ export function SEOHead({
       <meta name="twitter:image" content={`${siteUrl}${image}`} />
 
       {/* Additional SEO */}
-      <meta name="geo.region" content="AU-VIC" />
-      <meta name="geo.placename" content="Springvale, Melbourne" />
+      <meta name="geo.region" content="AU-NSW" />
+      <meta name="geo.placename" content="Sydney, NSW" />
       <meta name="robots" content="index, follow" />
 
       {/* Structured Data */}

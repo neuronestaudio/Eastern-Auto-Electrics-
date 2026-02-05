@@ -33,9 +33,9 @@
     --muted: 220 14% 96%;
     --muted-foreground: 220 10% 46%;
     
-    /* Accent: Muted Gold */
-    --accent: 42 65% 55%;
-    --accent-foreground: 220 15% 12%;
+    /* Accent: Dark Navy */
+    --accent: 220 65% 35%;
+    --accent-foreground: 40 20% 96%;
     
     /* Destructive */
     --destructive: 0 72% 51%;
@@ -44,13 +44,13 @@
     /* Borders and inputs */
     --border: 220 13% 90%;
     --input: 220 13% 90%;
-    --ring: 42 65% 55%;
+    --ring: 220 65% 35%;
     
     --radius: 0.625rem;
     
     /* Custom tokens */
     --hero-gradient: linear-gradient(135deg, hsl(220 15% 12%) 0%, hsl(220 20% 22%) 100%);
-    --gold-gradient: linear-gradient(135deg, hsl(42 65% 55%) 0%, hsl(38 70% 45%) 100%);
+    --gold-gradient: linear-gradient(135deg, hsl(220 65% 35%) 0%, hsl(220 70% 25%) 100%);
     --card-shadow: 0 4px 24px -4px hsl(220 20% 12% / 0.08);
     --card-shadow-hover: 0 12px 40px -8px hsl(220 20% 12% / 0.15);
     --section-padding: clamp(3rem, 8vw, 6rem);
@@ -63,7 +63,7 @@
     --sidebar-accent: 220 10% 96%;
     --sidebar-accent-foreground: 220 15% 18%;
     --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 42 65% 55%;
+    --sidebar-ring: 220 65% 35%;
   }
 
   .dark {
@@ -93,7 +93,7 @@
     
     --border: 220 15% 20%;
     --input: 220 15% 20%;
-    --ring: 42 65% 55%;
+    --ring: 220 65% 35%;
     
     --hero-gradient: linear-gradient(135deg, hsl(220 20% 6%) 0%, hsl(220 18% 14%) 100%);
     
@@ -104,7 +104,7 @@
     --sidebar-accent: 220 15% 14%;
     --sidebar-accent-foreground: 40 20% 96%;
     --sidebar-border: 220 15% 18%;
-    --sidebar-ring: 42 65% 55%;
+    --sidebar-ring: 220 65% 35%;
   }
 }
 
@@ -164,7 +164,7 @@
   .btn-primary {
     @apply inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 font-semibold transition-all duration-200;
     background: var(--gold-gradient);
-    color: hsl(var(--primary));
+     color: hsl(0 0% 100%);
   }
 
   .btn-primary:hover {

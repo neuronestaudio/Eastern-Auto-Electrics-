@@ -7,23 +7,23 @@ import { Award, Users, Target, Wrench } from "lucide-react";
 const values = [
   {
     icon: Award,
-    title: "Quality First",
-    description: "We never cut corners. Every tile is laid with precision and every waterproofing membrane is applied to Australian Standards.",
+    title: "Safety First",
+    description: "Every installation meets Australian electrical standards. We prioritize safety in everything we do to protect your property and family.",
   },
   {
     icon: Users,
-    title: "Client Focused",
-    description: "Your satisfaction is our priority. We communicate clearly, respect your time, and deliver on our promises.",
+    title: "Professional Service",
+    description: "Our certified electricians arrive on time, communicate clearly, and treat your home with respect. You'll understand what we're doing and why.",
   },
   {
     icon: Target,
-    title: "Attention to Detail",
-    description: "From perfect grout lines to seamless waterproofing, we sweat the small stuff so you don't have to.",
+    title: "Transparent Pricing",
+    description: "No hidden fees, no surprises. We provide upfront quotes and explain all costs before we start any work.",
   },
   {
     icon: Wrench,
-    title: "Expert Craftsmanship",
-    description: "With over a decade of experience, our team brings expertise and skill to every project, big or small.",
+    title: "Expert Excellence",
+    description: "With years of experience across Melbourne, our team has the skills and knowledge to handle any electrical challenge.",
   },
 ];
 
@@ -31,8 +31,8 @@ const About = () => {
   return (
     <>
       <SEOHead
-        title="About Us | NZI Tiling & Waterproofing Melbourne"
-        description="Learn about NZI Tiling & Waterproofing - Melbourne's trusted experts in tiling and waterproofing with over 10 years of experience. Licensed, insured, and committed to quality."
+        title="About Us | EASTERN AUTO ELECTRICS - Sydney Electricians"
+        description="Learn about EASTERN AUTO ELECTRICS - Sydney's trusted electricians with 24/7 emergency service. Licensed, insured, and committed to safety and quality."
         canonical="/about"
       />
       <Layout>
@@ -48,10 +48,10 @@ const About = () => {
                 About Us
               </span>
               <h1 className="mb-6 text-4xl font-bold text-white sm:text-5xl">
-                Melbourne's Trusted Tiling & Waterproofing Experts
+                Sydney's Trusted 24/7 Electricians
               </h1>
               <p className="text-lg text-white/80">
-                For over a decade, NZI Tiling & Waterproofing has been delivering exceptional craftsmanship to homes and businesses across Melbourne.
+                EASTERN AUTO ELECTRICS has been providing reliable residential, commercial, and industrial electrical services to Sydney since day one.
               </p>
             </motion.div>
           </div>
@@ -67,17 +67,17 @@ const About = () => {
                 viewport={{ once: true }}
               >
                 <h2 className="mb-6 text-3xl font-bold text-foreground">
-                  Our Story
+                  Who We Are
                 </h2>
                 <div className="space-y-4 text-muted-foreground">
                   <p>
-                    NZI Tiling & Waterproofing was founded with a simple mission: to deliver the highest quality tiling and waterproofing services in Melbourne. What started as a one-man operation has grown into a trusted team of skilled professionals.
+                    EASTERN AUTO ELECTRICS is your go-to electrical service provider for Sydney and surrounding suburbs. We're fully licensed, insured, and 24/7 available for emergencies and scheduled work.
                   </p>
                   <p>
-                    Based in Springvale and serving all of Melbourne, we've completed hundreds of projects ranging from luxury bathroom renovations to large-scale commercial fit-outs. Our reputation is built on precision workmanship, reliable service, and genuine care for our clients.
+                    Our team of certified electricians specializes in residential rewiring, commercial installations, switchboard upgrades, lighting design, data cabling, and emergency electrical repairs. Whether it's a small repair or a complete electrical fitout, we handle it with professionalism and expertise.
                   </p>
                   <p>
-                    We're proud to be fully licensed and insured, with all waterproofing work certified to AS 3740 standards. Every project we undertake is backed by our commitment to quality and our comprehensive warranty.
+                    We're committed to transparent pricing, safety compliance, and customer satisfaction. Every job comes with proper certification and warranties, because you deserve to know your electrical systems are safe and reliable.
                   </p>
                 </div>
               </motion.div>
@@ -90,8 +90,8 @@ const About = () => {
               >
                 <div className="aspect-[4/3] overflow-hidden rounded-2xl">
                   <img
-                    src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&h=600&fit=crop"
-                    alt="Professional tiling work"
+                    src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&h=600&fit=crop"
+                    alt="Professional electrician at work"
                     className="h-full w-full object-cover"
                   />
                 </div>
@@ -110,10 +110,10 @@ const About = () => {
               className="mb-12 text-center"
             >
               <h2 className="mb-4 text-3xl font-bold text-foreground">
-                Our Values
+                Our Principles
               </h2>
               <p className="mx-auto max-w-2xl text-muted-foreground">
-                These principles guide everything we do, from the first quote to the final tile.
+                These values define how we work and the service you'll receive from us.
               </p>
             </motion.div>
 
@@ -151,10 +151,10 @@ const About = () => {
               viewport={{ once: true }}
             >
               <h2 className="mb-4 text-3xl font-bold text-foreground">
-                Ready to Start Your Project?
+                Need Electrical Work Done?
               </h2>
               <p className="mx-auto mb-8 max-w-xl text-muted-foreground">
-                Get in touch today for a free, no-obligation quote.
+                Call today for a free quote or emergency service available 24/7.
               </p>
               <Link to="/contact" className="btn-primary">
                 Get a Free Quote

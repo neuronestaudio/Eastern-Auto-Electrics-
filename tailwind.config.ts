@@ -51,9 +51,9 @@ export default {
           foreground: "hsl(var(--card-foreground))",
         },
         gold: {
-          DEFAULT: "hsl(42 65% 55%)",
-          light: "hsl(42 60% 65%)",
-          dark: "hsl(38 70% 45%)",
+          DEFAULT: "hsl(220 65% 35%)",
+          light: "hsl(220 60% 45%)",
+          dark: "hsl(220 70% 25%)",
         },
         slate: {
           custom: "hsl(220 15% 18%)",

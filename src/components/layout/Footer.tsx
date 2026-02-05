@@ -37,14 +37,14 @@ export function Footer() {
           {/* Company Info */}
           <div className="lg:col-span-1">
             <Link to="/" className="mb-6 flex items-center gap-3">
-              <img src="/Meisan_-removebg-preview.png" alt="Meisam Tiling & Stone" className="h-10 w-10" />
+              <img src="/Meisan_-removebg-preview.png" alt="EASTERN AUTO ELECTRICS" className="h-10 w-10" />
               <div>
-                <span className="font-bold text-primary-foreground">Meisam Tiling</span>
-                <span className="block text-xs text-primary-foreground/70">& Stone</span>
+                <span className="font-bold text-primary-foreground">EASTERN AUTO</span>
+                <span className="block text-xs text-primary-foreground/70">ELECTRICS</span>
               </div>
             </Link>
             <p className="mb-6 text-sm leading-relaxed text-primary-foreground/80">
-              Melbourne's trusted experts in tiling and waterproofing. Delivering quality craftsmanship for commercial and residential projects since day one.
+              Melbourne's trusted 24/7 electricians. Professional service for residential, commercial, and industrial electrical work. Licensed, insured, and always available.
             </p>
             <div className="flex gap-3">
               <a

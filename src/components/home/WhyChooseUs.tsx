@@ -4,28 +4,28 @@ import { Shield, Award, Clock, Sparkles, FileCheck } from "lucide-react";
 const reasons = [
   {
     icon: Shield,
-    title: "AS 3740 Compliant",
-    description: "All waterproofing work meets Australian Standards for wet areas, ensuring long-term protection.",
+    title: "Fully Licensed & Insured",
+    description: "All work completed by licensed electricians with comprehensive insurance coverage and police checks.",
   },
   {
     icon: Award,
-    title: "Licensed & Insured",
-    description: "Fully licensed tradesman with comprehensive insurance coverage for your peace of mind.",
+    title: "Certified & Qualified",
+    description: "Our team holds current electrical licenses and certifications with ongoing professional development.",
   },
   {
     icon: Clock,
-    title: "On Time, Every Time",
-    description: "We respect your schedule with punctual arrivals and realistic project timelines.",
+    title: "24/7 Emergency Response",
+    description: "Available around the clock for urgent electrical issues - no job too big or small.",
   },
   {
     icon: Sparkles,
-    title: "Clean Work Sites",
-    description: "We maintain tidy work areas and leave your space spotless after every job.",
+    title: "Professional Service",
+    description: "Punctual, courteous, and professional service with clean-up and minimal disruption to your property.",
   },
   {
     icon: FileCheck,
-    title: "Warranty-Backed",
-    description: "Confident in our craftsmanship with warranty coverage on all completed work.",
+    title: "Safety Compliance First",
+    description: "All work meets Australian electrical standards with compliance certificates provided for every job.",
   },
 ];
 
@@ -44,10 +44,10 @@ export function WhyChooseUs() {
               Why Choose Us
             </span>
             <h2 className="mb-4 text-3xl font-bold text-foreground sm:text-4xl">
-              Quality You Can Trust
+              Electrical Expertise You Can Trust
             </h2>
             <p className="mb-8 text-muted-foreground">
-              With years of experience across Melbourne, we've built our reputation on delivering exceptional tiling and waterproofing work that stands the test of time.
+              With years of experience serving Melbourne's residential and commercial clients, we've built a reputation for reliable, professional electrical services backed by expertise and integrity.
             </p>
 
             <div className="space-y-4">
@@ -85,8 +85,8 @@ export function WhyChooseUs() {
           >
             <div className="aspect-[4/3] overflow-hidden rounded-2xl">
               <img
-                src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800&h=600&fit=crop"
-                alt="Professional tiling work in progress"
+                src="/6.webp"
+                alt="Licensed electrician at work"
                 className="h-full w-full object-cover"
               />
             </div>

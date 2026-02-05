@@ -2,11 +2,11 @@ import { motion } from "framer-motion";
 import { Award, Shield, Clock, Star, Wrench } from "lucide-react";
 
 const stats = [
-  { icon: Clock, value: "10+", label: "Years Experience" },
-  { icon: Shield, value: "AS 3740", label: "Compliant" },
-  { icon: Award, value: "Licensed", label: "& Insured" },
-  { icon: Star, value: "5.0", label: "Google Rating" },
-  { icon: Wrench, value: "500+", label: "Projects Completed" },
+  { icon: Clock, value: "24/7", label: "Emergency Service" },
+  { icon: Shield, value: "Licensed", label: "& Insured" },
+  { icon: Award, value: "Certified", label: "Electricians" },
+  { icon: Star, value: "5.0", label: "Customer Rating" },
+  { icon: Wrench, value: "1000+", label: "Jobs Completed" },
 ];
 
 export function TrustStrip() {

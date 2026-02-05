@@ -16,10 +16,10 @@ export function ContactSection() {
               Contact Us
             </span>
             <h2 className="mb-4 text-3xl font-bold text-foreground sm:text-4xl">
-              Get in Touch
+              Need an Electrician?
             </h2>
             <p className="mb-8 text-muted-foreground">
-              Ready to start your project? Contact us today for a free quote or to discuss your tiling and waterproofing needs.
+              Available 24/7 for emergency electrical work or to discuss your residential, commercial, and industrial electrical needs. Call for a free quote today.
             </p>
 
             <div className="space-y-6">
@@ -33,17 +33,20 @@ export function ContactSection() {
                 </div>
                 <div>
                   <span className="mb-1 block font-semibold text-foreground">
-                    Phone
+                    Emergency Line
                   </span>
                   <span className="text-lg font-medium text-accent">
                     0424 479 303
+                  </span>
+                  <span className="block text-sm text-muted-foreground mt-1">
+                    24/7 Response
                   </span>
                 </div>
               </a>
 
               {/* Email */}
               <a
-                href="mailto:nzi_tiling@outlook.com"
+                href="mailto:info@easternautelectrics.com.au"
                 className="flex items-start gap-4 rounded-xl bg-card p-4 transition-shadow hover:shadow-md"
               >
                 <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-accent/10">
@@ -54,7 +57,7 @@ export function ContactSection() {
                     Email
                   </span>
                   <span className="text-muted-foreground">
-                    nzi_tiling@outlook.com
+                    info@easternautelectrics.com.au
                   </span>
                 </div>
               </a>
@@ -66,12 +69,14 @@ export function ContactSection() {
                 </div>
                 <div>
                   <span className="mb-1 block font-semibold text-foreground">
-                    Business Hours
+                    Hours
                   </span>
                   <span className="text-muted-foreground">
-                    Mon-Fri: 7am - 5pm
+                    Mon-Fri: 7am - 6pm
                     <br />
                     Sat: 8am - 2pm
+                    <br />
+                    Emergency: 24/7
                   </span>
                 </div>
               </div>
@@ -86,7 +91,7 @@ export function ContactSection() {
                     Service Area
                   </span>
                   <span className="text-muted-foreground">
-                    Springvale & Melbourne-wide
+                    Sydney Metro & All Suburbs
                   </span>
                 </div>
               </div>
@@ -101,14 +106,14 @@ export function ContactSection() {
             className="overflow-hidden rounded-2xl"
           >
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d50547.70455692898!2d145.12823987232287!3d-37.93847689782571!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad66b0c1f0dd7a5%3A0x5045675218ce840!2sSpringvale%20VIC!5e0!3m2!1sen!2sau!4v1700000000000!5m2!1sen!2sau"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d211772.30625346993!2d150.63391157419227!3d-33.867134852095196!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b129ce733d0c5c3%3A0x5017d681632ccc0!2sSydney%20NSW!5e0!3m2!1sen!2sau!4v1700000000000!5m2!1sen!2sau"
               width="100%"
               height="100%"
               style={{ border: 0, minHeight: "400px" }}
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="NZI Tiling Service Area - Springvale, Melbourne"
+              title="EASTERN AUTO ELECTRICS Service Area - Sydney"
             />
           </motion.div>
         </div>
